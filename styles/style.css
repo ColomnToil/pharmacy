@@ -3,7 +3,7 @@
     --bg-section-color: #2c7fb8;
     --first-color: #333;
     --second-color: #666;
-
+    --btn-total-order: #28a745;
 }
 
 * {
@@ -17,8 +17,8 @@ body {
     color: var(--first-color);
 }
 
-
-.products-section {
+.products-section,
+.order-section {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -117,3 +117,38 @@ header {
     transition: background-color 0.3s;
 }
 
+.order-summary {
+    background: white;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+}
+
+.order-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: var(--bg-section-color);
+    text-align: center;
+}
+
+.total-amount {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--bg-section-color);
+}
+
+.order-btn {
+    background-color: var(--btn-total-order);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    width: 100%;
+}
