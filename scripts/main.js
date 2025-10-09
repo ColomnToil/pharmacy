@@ -56,8 +56,15 @@ btnPlus.forEach(e => {
 
 btnAddToCart.forEach(e => {
     e.addEventListener('click', function () {
-        const inputAmountProduct = e.parentElement.querySelector('.quantity-input').value
-        inputAmountProduct > 0 ? totalSum += e.value * inputAmountProduct : false
+        const inputAmountProduct = e.parentElement.querySelector('.quantity-input')
+        if ((Number(inputAmountProduct.value) > 0) && (Number(inputAmountProduct.value) <= Number(inputAmountProduct.max))) {
+            totalSum += e.value * inputAmountProduct.value
+            inputAmountProduct.max -= inputAmountProduct.value
+            inputAmountProduct.value = 0
+            e.parentElement.querySelector('.product-amount').innerText = `На складе: ${inputAmountProduct.max}`
+        } else {
+            alert('Недопустимое количество выбранного товара')
+        }
         renderTotalSum()
     })
 });
