@@ -25,10 +25,10 @@
                         <div class="product-price">150 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="150" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
 
@@ -38,10 +38,10 @@
                         <div class="product-price">100 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="100" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
 
@@ -51,10 +51,10 @@
                         <div class="product-price">50 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="50" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
 
@@ -64,10 +64,10 @@
                         <div class="product-price">250 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="250" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
 
@@ -77,10 +77,10 @@
                         <div class="product-price">500 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="500" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
 
@@ -90,10 +90,10 @@
                         <div class="product-price">125 р.</div>
                         <div class="quantity-controls">
                             <button class="quantity-btn minus">-</button>
-                            <input type="number" class="quantity-input" value="0">
+                            <input type="number" class="quantity-input" min="0" value="0">
                             <button class="quantity-btn plus">+</button>
                         </div>
-                        <button class="add-to-cart">Добавить в корзину</button>
+                        <button value="125" class="add-to-cart">Добавить в корзину</button>
                     </div>
                 </div>
             </div>
@@ -101,11 +101,15 @@
         <section class="order-section">
             <div class="order-summary">
                 <h3 class="order-title">Сумма заказа</h3>
+                <div class="no-sel-amount">
+                    <span>Стоимость без скидки:</span>
+                    <span id="no-sel-amount"></span>
+                </div>
                 <div class="total-amount">
-                    <span>:</span>
+                    <span>Общая стоимость:</span>
                     <span id="total-amount"></span>
                 </div>
-                <button class="order-btn" id="place-order-btn">Заказать</button>
+                <button class="order-btn">Заказать</button>
             </div>
         </section>
     </main>

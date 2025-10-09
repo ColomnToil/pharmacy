@@ -31,7 +31,7 @@ header {
 }
 
 .logo h1 {
-    font-size: 24px;
+    font-size: 48px;
     text-align: center;
 }
 
@@ -132,7 +132,8 @@ header {
     text-align: center;
 }
 
-.total-amount {
+.total-amount,
+.no-sel-amount {
     display: flex;
     justify-content: space-between;
     font-size: 20px;
