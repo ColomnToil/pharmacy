@@ -1,0 +1,31 @@
+:root {
+    --bg-body-color: #f5f9fc;
+    --bg-section-color: #2c7fb8;
+    --first-color: #333;
+
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+body {
+    background-color: var(--bg-body-color);
+    color: var(--first-color);
+}
+
+
+
+header {
+    background-color: var(--bg-section-color);
+    color: white;
+    padding: 15px 0;
+}
+
+.logo h1 {
+    font-size: 24px;
+    text-align: center;
+}
+
