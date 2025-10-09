@@ -133,7 +133,8 @@ header {
 }
 
 .total-amount,
-.no-sel-amount {
+.no-sel-amount,
+.sel-info {
     display: flex;
     justify-content: space-between;
     font-size: 20px;
